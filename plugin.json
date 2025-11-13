@@ -1,0 +1,15 @@
+{
+    "id": "votegoal",
+    "name": "Vote Goal",
+    "version": "1.0.5",
+    "description": "Extension du plugin Vote",
+    "url": "https://google.com",
+    "authors": [
+        "ImNotElGeeker"
+    ],
+    "azuriom_api": "1.2.0",
+    "providers": [
+        "\\Azuriom\\Plugin\\VoteGoal\\Providers\\VoteGoalServiceProvider",
+        "\\Azuriom\\Plugin\\VoteGoal\\Providers\\RouteServiceProvider"
+    ]
+}
